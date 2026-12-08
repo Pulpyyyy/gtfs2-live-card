@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Added
+
+- The card and its editor speak Italian. Translated by echopage1964 in #9.
+
 ## 2.6.0
 
 ### Added
