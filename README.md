@@ -31,7 +31,7 @@ A Lovelace card for the [gtfs2](https://github.com/vingerha/gtfs2) Home Assistan
 - **Vehicle tracking**: tap a vehicle to follow it, with its terminus, its next stop and its speed.
 - **Honest about the feed**: a cancelled run or one not stopping stays on the board, struck through. Operator alerts sit on the runs they name. A line that runs neither today nor for days says when it is back, and a realtime source that goes quiet is flagged instead of freezing its vehicles on the map.
 - **Minimal YAML**: a list of sensors is enough. The line name, its official colour, its mode, its files and its stops all come from the sensor. They are remembered, so a line out of service at night keeps its identity.
-- **Visual editor** covering the whole configuration. The card and its editor speak the language of your Home Assistant profile: English, French, German, Spanish or Portuguese.
+- **Visual editor** covering the whole configuration. The card and its editor speak the language of your Home Assistant profile: English, French, German, Spanish, Portuguese or Italian.
 
 ## Requirements
 

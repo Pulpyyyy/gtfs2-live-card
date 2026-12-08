@@ -75,7 +75,7 @@ export default {
         loading: "Caricamento posizioni…",
         unreachable: "Posizioni non raggiungibili: controlla <code>positions_url</code> (dettagli nella console)",
         no_source: "Nessuna sorgente: aggiungi <code>positions_url</code> o <code>route_url</code>, oppure usa sensori che espongono gli attributi del percorso.",
-        no_vehicle: "Nessun {mp} in servizio",
+        no_vehicle: "Nessun {m} in servizio",
         route_only: "percorso programmato",
         route_unreachable: "Tracciato del percorso non raggiungibile: controlla <code>route_url</code> (dettagli nella console)",
         hint_wheel: "Ctrl + rotellina per lo zoom",

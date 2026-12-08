@@ -20,7 +20,7 @@ console.info(
  * sensor attributes, with explicit YAML values always overriding.
  *
  * i18n: all user-facing strings exist in en, fr, de, es and pt (the gtfs2
- * project languages), in the language of the user's Home Assistant
+ * project languages) and it, in the language of the user's Home Assistant
  * profile. A visual editor is provided for the simple, sensors-list
  * configuration.
  *
@@ -489,7 +489,7 @@ function loadMapLibre() {
  * Adding a language: copy ./lang/en.js, translate the values, and add its code
  * to LANGS below. */
 
-const LANGS = ["en", "fr", "de", "es", "pt"];   // the gtfs2 project languages
+const LANGS = ["en", "fr", "de", "es", "pt", "it"];   // the gtfs2 project languages, then Italian
 
 const LANG = {};
 
